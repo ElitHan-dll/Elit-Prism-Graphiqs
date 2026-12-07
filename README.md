@@ -1,9 +1,9 @@
 # Elit-Prism-Graphiqs
 Graphics mod for the Prism3D Engine
 
-**License | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html)**:
+**License | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html)**
 
-**Engine | [Prism3D](https://trucksimulator.wiki.gg/wiki/Prism3D)**:
+**Engine | [Prism3D](https://trucksimulator.wiki.gg/wiki/Prism3D)**
 
 An elite, high-performance **DirectX 11 Graphics Mod & Overlay Framework** built specifically for the Prism3D Engine (Euro Truck Simulator 2 & American Truck Simulator).
 
