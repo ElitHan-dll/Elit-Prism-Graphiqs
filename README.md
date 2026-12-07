@@ -6,7 +6,7 @@ Graphics mod for the Prism3D Engine
 
 **Engine | [Prism3D](https://trucksimulator.wiki.gg/wiki/Prism3D)**
 
-An elite, high-performance **DirectX 11 Graphics Mod & Overlay Framework** built specifically for the Prism3D Engine (Euro Truck Simulator 2 & American Truck Simulator).
+An elite, high-performance **DirectX 11 Graphics Mod & Overlay Framework** built specifically for the Prism3D Euro Truck Simulator 2.
 
 This framework features a dual-module architecture: a lightweight standalone proxy loader (`d3d11.dll`) and a dynamic core rendering engine (`elit_prism_graphiqs_1.0.0.dll`) loaded asynchronously from the cloud.
 
