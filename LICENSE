@@ -199,3 +199,29 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+   ---------------------------------------------------------------------------
+   THIRD-PARTY NOTICES
+   ---------------------------------------------------------------------------
+   This software contains third-party open-source components managed under 
+   their respective licenses:
+
+   1. Dear ImGui
+      • Copyright (c) 2014-2026 Omar Cornut
+      • Licensed under the MIT License.
+
+   2. MinHook
+      • Copyright (c) 2009-2026 Tsuda Kageyu
+      • Licensed under the BSD 2-Clause License.
+
+   ---------------------------------------------------------------------------
+   SCS SOFTWARE DISCLAIMER & LEGAL NOTICE
+   ---------------------------------------------------------------------------
+   This project is an independent open-source modification and is not affiliated, 
+   associated, authorized, endorsed by, or in any way officially connected with 
+   SCS Software, Euro Truck Simulator 2, or any of its subsidiaries or affiliates. 
+   
+   "Euro Truck Simulator 2", "Prism3D", and "SCS Software" are registered 
+   trademarks of SCS Software. All original game assets, SDK references, and 
+   engine behaviors utilized or modified by this software remain the intellectual 
+   property of their respective owners.
