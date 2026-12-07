@@ -1,5 +1,5 @@
 # Elit-Prism-Graphiqs
-Graphics mod for the Prism3D Render Engine
+Graphics mod for the Prism3D Engine
 
 **License | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html)**:
 
